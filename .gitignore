@@ -1,0 +1,18 @@
+# Java
+target/
+bin/
+*.class
+.settings/
+.project
+.classpath
+
+# Node
+node_modules/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
